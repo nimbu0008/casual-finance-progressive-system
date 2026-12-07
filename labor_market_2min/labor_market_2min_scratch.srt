@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:04,000
+The United States added 165,000 jobs in October.
+
+2
+00:00:04,000 --> 00:00:08,000
+The unemployment rate fell to 4.1%.
+
+3
+00:00:08,000 --> 00:00:12,000
+By the usual headline measures, that sounds like a healthy labor market.
+
+4
+00:00:12,000 --> 00:00:20,000
+But there is another number worth looking at. Nearly 2 million Americans have been unemployed for at least 6 months.
+
+5
+00:00:20,000 --> 00:00:24,000
+The median jobless spell reached 11.9 weeks in October, the longest since late 2021.
+
+6
+00:00:24,000 --> 00:00:29,000
+Nearly 2 million Americans have been unemployed for at least 6 months.
+
+7
+00:00:29,000 --> 00:00:40,000
+And when the Labor Department released its latest weekly report on November 19, continuing unemployment claims jumped by 70,000 to 1.763 million.
+
+8
+00:00:40,000 --> 00:00:46,000
+So how can the unemployment rate be low while finding a job is getting harder?
+
+9
+00:00:46,000 --> 00:00:52,000
+The answer is that America has a labor market with very little movement.
+
+10
+00:00:52,000 --> 00:00:58,000
+Companies are not laying off many workers, but they are not hiring many new ones either.
+
+11
+00:00:58,000 --> 00:01:06,000
+People who already have jobs are holding on, while people who lose a job can wait much longer for the next opportunity.
+
+12
+00:01:06,000 --> 00:01:14,000
+That combination keeps unemployment down while making the market more vulnerable than the headline suggests.
+
+13
+00:01:14,000 --> 00:01:20,000
+This is not a claim that a recession has started or that mass layoffs are inevitable.
+
+14
+00:01:20,000 --> 00:01:29,000
+It is a warning about the structure underneath a seemingly calm number.
+
+15
+00:01:29,000 --> 00:01:38,000
+To understand it, start with the unemployment rate. It tells us the share of people in the labor force who do not have a job but are actively looking for one.
+
+16
+00:01:38,000 --> 00:01:52,000
+It is useful, but it does not tell us how easily someone can move from one job to another, how long an unemployed person has to search, or how quickly an employer is willing to hire.
+
+17
+00:01:52,000 --> 00:02:00,000
+Two labor markets can have the same unemployment rate and be very different underneath.

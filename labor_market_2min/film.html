@@ -1,0 +1,83 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background-color: #FFFFFF; width: 1920px; height: 1080px; overflow: hidden; }
+  .track-evidence { z-index: 10; }
+  .track-props    { z-index: 30; }
+  .track-host     { z-index: 40; }
+  .track-markers  { z-index: 50; }
+</style>
+</head>
+<body>
+
+  <!-- TRACK 1 (z10): PRE-ANIMATED EVIDENCE MP4s & BASE ARTICLES -->
+  <section class="track-evidence">
+    <img id="ev0-headline" src="evidence_mp4s/00-12-00_z1_evidence_oct_payrolls_base.png#t=0,12.0" at="0.000"
+         style="left: 240px; top: 65px; width: 1440px;">
+    <video id="ev1-payrolls" src="evidence_mp4s/00-12-00_z1_evidence_oct_payrolls.mp4#t=0,8.0" at="12.000"
+           style="left: 0px; top: 0px; width: 1920px; height: 1080px;"></video>
+    <video id="ev2-claims" src="evidence_mp4s/00-29-00_z1_evidence_nov19_claims.mp4#t=0,11.0" at="29.000"
+           style="left: 0px; top: 0px; width: 1920px; height: 1080px;"></video>
+  </section>
+
+  <!-- TRACK 2 (z30): TRANSPARENT OVERLAY PROPS & SECONDARY ACTORS -->
+  <section class="track-props">
+    <img id="p-check" src="overlays/00-08-00_z3_overlay_checkmark_green.png#t=0,4.0" at="8.000"
+         style="left: 1480px; top: 180px; width: 240px;">
+    <img id="p-cal" src="overlays/00-20-00_z3_overlay_calendar_11_9_wks.png#t=0,9.0" at="19.900"
+         style="left: 520px; top: 220px; width: 520px;">
+    <img id="p-door" src="overlays/00-46-00_z3_overlay_locked_revolving_door.png#t=0,12.0" at="45.900"
+         style="left: 420px; top: 240px; width: 540px;">
+    <img id="p-lowfire" src="overlays/00-52-00_z3_overlay_paper_low_firing.png#t=0,6.0" at="51.900"
+         style="left: 90px; top: 340px; width: 320px; rotate: -4deg;">
+    <img id="p-lowhire" src="overlays/00-52-15_z3_overlay_paper_low_hiring.png#t=0,6.0" at="52.400"
+         style="left: 980px; top: 340px; width: 320px; rotate: 3.5deg;">
+    <img id="p-desk" src="overlays/00-58-00_z3_overlay_office_desk.png#t=0,16.0" at="57.900"
+         style="left: 160px; top: 420px; width: 540px;">
+    <img id="p-sec-hold" src="assets_png/sec_analyst_listening.png#t=0,16.0" at="57.900"
+         style="left: 120px; top: 220px; width: 340px;">
+    <img id="p-wait" src="overlays/01-02-00_z3_overlay_bysider_waiting_bench.png#t=0,12.0" at="62.000"
+         style="left: 1020px; top: 220px; width: 640px;">
+    <img id="p-wave" src="overlays/01-20-00_z3_overlay_fragile_structure_wave.png#t=0,9.0" at="80.000"
+         style="left: 180px; top: 320px; width: 880px;">
+    <img id="p-pie" src="overlays/01-29-00_z3_overlay_pie_chart_4_1.png#t=0,9.0" at="88.900"
+         style="left: 260px; top: 220px; width: 620px;">
+    <img id="p-search" src="overlays/01-38-00_z3_overlay_search_magnifying_glass.png#t=0,14.0" at="98.000"
+         style="left: 220px; top: 260px; width: 380px;">
+    <img id="p-watch" src="overlays/01-43-00_z3_overlay_stopwatch_duration.png#t=0,9.0" at="103.000"
+         style="left: 740px; top: 260px; width: 380px;">
+    <img id="p-sec-hire" src="assets_png/sec_analyst_arguing.png#t=0,4.0" at="108.000"
+         style="left: 1320px; top: 280px; width: 420px;">
+  </section>
+
+  <!-- TRACK 3 (z40): MAIN HOST RED-CAP (IN-PLACE POSE SWAPS, SELECTIVE BEATS ONLY) -->
+  <section class="track-host">
+    <img id="host-skeptic" src="assets_png/char_thinking_chin.png#t=0,4.0" at="7.900"
+         style="left: 1380px; top: 480px; width: 420px;">
+    <img id="host-neutral" src="assets_png/char_host_neutral.png#t=0,6.0" at="39.900"
+         style="left: 1320px; top: 420px; width: 440px;">
+    <img id="host-pointer" src="assets_png/char_teacher_pointer.png#t=0,12.0" at="45.900"
+         style="left: 1320px; top: 420px; width: 440px;">
+    <img id="host-desk" src="assets_png/char_workstation_laptop.png#t=0,15.0" at="73.900"
+         style="left: 1280px; top: 540px; width: 520px;">
+    <img id="host-pie-ptr" src="assets_png/char_teacher_pointer.png#t=0,9.0" at="88.900"
+         style="left: 1320px; top: 420px; width: 440px;">
+  </section>
+
+  <!-- TRACK 4 (z50): OVERSIZED MARKER OVERLAYS & CRACKS -->
+  <section class="track-markers">
+    <img id="m-crack" src="overlays/01-06-00_z5_overlay_red_crack_line.png#t=0,8.0" at="66.000"
+         style="left: 240px; top: 820px; width: 1440px;">
+  </section>
+
+  <!-- TRACK 5: CLEAN 48kHz NARRATION AUDIO (ZERO SFX) -->
+  <section>
+    <audio id="narration" src="voiceover_2min.mp3" at="0"></audio>
+  </section>
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+# Ignore everything in the mixed workspace by default (strictly excludes all Ricks Clips files/folders)
+/*
+
+# Track .gitignore
+!/.gitignore
+
+# Casual Finance root files (< 90 MB)
+!/SKILL.md
+!/film.html
+!/auto_audit_watcher.ps1
+!/casual finance manual or progressive editing data.md
+!/progressive-visual-event-breakdown-guide (2).md
+!/scratch_audio_first60s.wav
+
+# Casual Finance folders
+!/casual_finance_system/
+!/casual finace refffrence video/
+!/labor_market_2min/
+!/evidence_mp4s/
+!/assets_png/
+!/tools/
+!/video_frames_sample/
+
+# Exclude build/cache/venv directories anywhere
+node_modules/
+__pycache__/
+.venv/
+*.pyc
+
+# Explicitly exclude Casual Finance archive > 90 MB (126.89 MB)
+/CASUALLY_FINANCE_ONETAKE_MASTER_SKILL_BACKUP.zip
